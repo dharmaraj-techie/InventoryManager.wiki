@@ -16,14 +16,14 @@ This app is Intended for small business and shops who needs to keep track of the
 ![screenshot_2017-12-23-16-37-36](https://user-images.githubusercontent.com/26398734/35030767-4aaa77e6-fb86-11e7-9f4a-1dae31ca5391.png)
 
 ### Screen 2
-![](https://drive.google.com/open?id=1EgnK9di4DyygagP_Iz_i81DSrjpydPzy)
+![screenshot_2017-12-23-16-37-50](https://user-images.githubusercontent.com/26398734/35032086-99d09c56-fb8b-11e7-834e-2d215922a0de.png)
 
 ### Screen 3
-![](https://drive.google.com/open?id=18rAxL3qALyES3WR7bavlXLDAXYMX3JVR)
+![screenshot_2017-12-23-16-38-25](https://user-images.githubusercontent.com/26398734/35032094-a3a0f9b0-fb8b-11e7-8eba-77a4e4c7870d.png)
 EdiProductActivity. And also act as the AddProductActivty
 
 ### Widget
-![](https://drive.google.com/open?id=1zx9ZmAH4Rj8hFhat6CSRCKy0d__px_oD)
+![screenshot_2017-12-23-16-39-22](https://user-images.githubusercontent.com/26398734/35032098-a94d728a-fb8b-11e7-9b47-fe5bdb95e9ae.png)
 
 
 
