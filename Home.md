@@ -13,7 +13,7 @@ This app is Intended for small business and shops who needs to keep track of the
 
 ## User Interface Mocks
 ### Screen 1
-![](https://drive.google.com/open?id=1Od0leuzBu0XeTqXLMdnyORa5MrFqJpzq)
+![screenshot_2017-12-23-16-37-36](https://user-images.githubusercontent.com/26398734/35030767-4aaa77e6-fb86-11e7-9f4a-1dae31ca5391.png)
 
 ### Screen 2
 ![](https://drive.google.com/open?id=1EgnK9di4DyygagP_Iz_i81DSrjpydPzy)
